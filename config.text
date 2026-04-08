@@ -1,0 +1,8 @@
+conda activate /pc2/groups/hpc-prf-dedsm/miniconda3/envs/binoculars
+export HF_HOME=/pc2/groups/hpc-prf-dedsm/huggingface
+export HUGGINGFACE_HUB_CACHE=$HF_HOME/hub
+export TRANSFORMERS_CACHE=$HF_HOME/transformers
+python main_latest.py
+
+-----
+cd /pc2/users/s/soumitri/binoculars/Binoculars
